@@ -8,7 +8,7 @@ Wersja 0.2.1 · grudzień 2026 · za darmo · po polsku
 
 ## Pobierz
 
-- **[integrator-sn-v0.2.1.zip](https://github.com/pelinrad5-hue/integrator-sn/raw/main/integrator-sn-v0.2.1.zip)** to skill gotowy do wgrania. Nie rozpakowuj go.
+- **[integrator-sn-v0.2.1.zip](https://github.com/manageby/integrator-sn/raw/main/integrator-sn-v0.2.1.zip)** to skill gotowy do wgrania. Nie rozpakowuj go.
 - **[Instrukcja instalacji (PDF)](Integrator-SN-instrukcja-instalacji.pdf)** prowadzi krok po kroku i podpowiada, co zrobić, gdy coś nie działa.
 
 ## Co robi
