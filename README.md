@@ -2,13 +2,13 @@
 
 **Skill do Claude, z którym rozmawiasz jak z ekspertem.** Najpierw około 15 minut rozmowy na interaktywnych ekranach, potem przegląd Twojego konta Claude i plan: co włączyć, co połączyć, co już działa, a co nie. Na koniec dostajesz dashboard i gotowy opis siebie, który wkleisz do innego asystenta AI.
 
-Wersja 0.2.1 · grudzień 2026 · za darmo · po polsku
+Wersja 0.2.2 · grudzień 2026 · za darmo · po polsku
 
 *A free, Polish-language skill for Claude. The interview and all screens are in Polish.*
 
 ## Pobierz
 
-- **[integrator-sn-v0.2.1.zip](https://github.com/manageby/integrator-sn/raw/main/integrator-sn-v0.2.1.zip)** to skill gotowy do wgrania. Nie rozpakowuj go.
+- **[integrator-sn-v0.2.2.zip](https://github.com/manageby/integrator-sn/raw/main/integrator-sn-v0.2.2.zip)** to skill gotowy do wgrania. Nie rozpakowuj go.
 - **[Instrukcja instalacji (PDF)](Integrator-SN-instrukcja-instalacji.pdf)** prowadzi krok po kroku i podpowiada, co zrobić, gdy coś nie działa.
 
 ## Co robi
@@ -37,7 +37,7 @@ Każda warstwa ma osobny stan i swoje zasady. Gdy coś się ze sobą gryzie, pie
 
 ## Szybka instalacja
 
-1. Pobierz `integrator-sn-v0.2.1.zip` i nie rozpakowuj go.
+1. Pobierz `integrator-sn-v0.2.2.zip` i nie rozpakowuj go.
 2. W Claude otwórz **Customize → Skills**, kliknij **+**, potem **Create skill** i **Upload a skill**, a następnie wskaż plik.
 3. Sprawdź, czy przełącznik przy `integrator-sn` jest włączony.
 4. W nowej rozmowie napisz: **integrator sn**.
@@ -65,6 +65,12 @@ Szczegóły i rozwiązywanie problemów są w [instrukcji PDF](Integrator-SN-ins
 Uwagi i pomysły chętnie przeczytam na LinkedIn.
 
 ## Zmiany
+
+**0.2.2 (grudzień 2026)**
+
+- Poprawka: w niektórych wersjach aplikacji kliknięcie w odpowiedź nie dawało widocznego efektu. Ekrany mają teraz zapasowe kolory, więc zaznaczenie widać zawsze.
+- Przy każdej odpowiedzi widać rodzaj wyboru: kółko oznacza jedną odpowiedź, kwadrat — kilka.
+- Ekrany działają dalej, nawet gdy dane z wcześniejszych kroków dotrą uszkodzone.
 
 **0.2.1 (grudzień 2026)**
 
